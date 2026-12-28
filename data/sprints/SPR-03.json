@@ -1,0 +1,79 @@
+{
+ "id": "SPR-03",
+ "title": "Blocker already cleared",
+ "goal": "Brokers can search the branch directory by postal code",
+ "day": 6,
+ "length": 10,
+ "team_size": 5,
+ "wip_limit": 5,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "DIR-1",
+   "title": "Postal code index",
+   "status": "Done",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "DIR-2",
+   "title": "Search API",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-2",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "DIR-3",
+   "title": "Results page",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-3",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "DIR-4",
+   "title": "Test data refresh",
+   "status": "In Review",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 4,
+   "role": "Dev-2",
+   "text": "Stuck on DIR-2, I don't have access to the staging database."
+  },
+  {
+   "id": "N2",
+   "day": 5,
+   "role": "Dev-2",
+   "text": "Access to staging came through this morning, DIR-2 is moving again."
+  },
+  {
+   "id": "N3",
+   "day": 6,
+   "role": "Dev-3",
+   "text": "DIR-3 was waiting on the API contract but we agreed it yesterday, all good."
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "mode": "agent",
+ "model": "zai-org/GLM-5.4",
+ "totals": {
+  "board": {
+   "planted": 15,
+   "caught": 15,
+   "missed": 0,
+   "wrong": 0
+  },
+  "notes": {
+   "planted": 9,
+   "caught": 8,
+   "missed": 1,
+   "wrong": 4
+  }
+ },
+ "detail": {
+  "SPR-01": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-02": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": [
+     {
+      "signal": "hidden_blocker",
+      "items": [
+       "STM-5"
+      ]
+     }
+    ]
+   }
+  },
+  "SPR-03": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-04": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-05": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-06": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": [
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "BSK-2"
+      ]
+     }
+    ]
+   }
+  },
+  "SPR-07": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "SEC-4"
+      ]
+     }
+    ],
+    "wrong": [
+     {
+      "signal": "hidden_blocker",
+      "items": [
+       "SEC-4"
+      ]
+     }
+    ]
+   }
+  },
+  "SPR-08": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-09": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-10": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-11": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-12": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": [
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "TIM-1"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

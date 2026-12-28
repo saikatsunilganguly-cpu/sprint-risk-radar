@@ -1,0 +1,90 @@
+{
+ "id": "SPR-07",
+ "title": "Two teams, one release",
+ "goal": "Members can reset a password by text message",
+ "day": 6,
+ "length": 10,
+ "team_size": 6,
+ "wip_limit": 6,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "SEC-1",
+   "title": "Text message provider set-up",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SEC-2",
+   "title": "Reset screen",
+   "status": "In Review",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SEC-3",
+   "title": "Rate limiting",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-3",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SEC-4",
+   "title": "Security review sign-off",
+   "status": "To Do",
+   "points": 2,
+   "role": "PO",
+   "days_in_status": 6,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SEC-5",
+   "title": "Test pack",
+   "status": "In Progress",
+   "points": 3,
+   "role": "QA-1",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 5,
+   "role": "PO",
+   "text": "The security team have a two week queue for reviews and SEC-4 isn't booked in yet."
+  },
+  {
+   "id": "N2",
+   "day": 6,
+   "role": "Dev-3",
+   "text": "SEC-3 done bar the tests."
+  },
+  {
+   "id": "N3",
+   "day": 6,
+   "role": "QA-1",
+   "text": "SEC-5 waiting for a test phone number from the infrastructure team."
+  }
+ ]
+}

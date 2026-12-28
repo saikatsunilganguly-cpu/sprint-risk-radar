@@ -1,0 +1,188 @@
+{
+ "mode": "keyword baseline",
+ "model": null,
+ "totals": {
+  "board": {
+   "planted": 15,
+   "caught": 15,
+   "missed": 0,
+   "wrong": 0
+  },
+  "notes": {
+   "planted": 9,
+   "caught": 2,
+   "missed": 7,
+   "wrong": 0
+  }
+ },
+ "detail": {
+  "SPR-01": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "PAY-220"
+      ]
+     }
+    ],
+    "wrong": []
+   }
+  },
+  "SPR-02": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-03": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-04": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_blocker",
+      "items": [
+       "CHK-1"
+      ]
+     }
+    ],
+    "wrong": []
+   }
+  },
+  "SPR-05": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "ADV-4"
+      ]
+     }
+    ],
+    "wrong": []
+   }
+  },
+  "SPR-06": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-07": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "SEC-4"
+      ]
+     }
+    ],
+    "wrong": []
+   }
+  },
+  "SPR-08": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-09": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-10": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_blocker",
+      "items": [
+       "BEN-2"
+      ]
+     },
+     {
+      "signal": "hidden_dependency",
+      "items": [
+       "BEN-3"
+      ]
+     }
+    ],
+    "wrong": []
+   }
+  },
+  "SPR-11": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [],
+    "wrong": []
+   }
+  },
+  "SPR-12": {
+   "board": {
+    "missed": [],
+    "wrong": []
+   },
+   "notes": {
+    "missed": [
+     {
+      "signal": "hidden_blocker",
+      "items": [
+       "TIM-2"
+      ]
+     }
+    ],
+    "wrong": []
+   }
+  }
+ }
+}

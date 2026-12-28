@@ -1,0 +1,167 @@
+{
+ "id": "SPR-01",
+ "title": "Payment method update",
+ "goal": "Customers can update their payment method without contacting support",
+ "day": 4,
+ "length": 10,
+ "team_size": 6,
+ "wip_limit": 6,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "PAY-210",
+   "title": "Payment method form UI",
+   "status": "Done",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-211",
+   "title": "Card tokenisation call",
+   "status": "Done",
+   "points": 5,
+   "role": "Dev-2",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-212",
+   "title": "Validation rules for expiry",
+   "status": "In Review",
+   "points": 3,
+   "role": "Dev-3",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-215",
+   "title": "Error states for declined cards",
+   "status": "In Review",
+   "points": 2,
+   "role": "Dev-1",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-217",
+   "title": "Vendor webhook for card updates",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-4",
+   "days_in_status": 2,
+   "blocked": true,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-219",
+   "title": "Audit log entry on change",
+   "status": "In Review",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-220",
+   "title": "Update default method across subscriptions",
+   "status": "To Do",
+   "points": 8,
+   "role": "Dev-3",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-221",
+   "title": "Accessibility pass",
+   "status": "To Do",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-222",
+   "title": "Regression test suite update",
+   "status": "In Progress",
+   "points": 3,
+   "role": "QA-1",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-223",
+   "title": "Refactor billing logger",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-4",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "PAY-224",
+   "title": "Marketing banner tweak",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": true
+  },
+  {
+   "key": "PAY-225",
+   "title": "Support macro text",
+   "status": "To Do",
+   "points": 3,
+   "role": "PO",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": true
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 3,
+   "role": "Dev-4",
+   "text": "PAY-217 is blocked on the vendor API, no reply since yesterday."
+  },
+  {
+   "id": "N2",
+   "day": 4,
+   "role": "Dev-3",
+   "text": "I can only pick up PAY-220 once the platform team turns on the new subscriptions endpoint."
+  },
+  {
+   "id": "N3",
+   "day": 4,
+   "role": "QA-1",
+   "text": "PAY-222 moving along, should finish tomorrow."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "ROBODAD-5",
+ "title": "RoboDad Sprint 5: Content & Social",
+ "goal": "Get RoboDad's content moving: Shorts, the next sleep video, TikTok carousels and Influencer Dad.",
+ "day": 5,
+ "length": 12,
+ "team_size": 1,
+ "wip_limit": 2,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "about": "Real data: a snapshot of the RoboDad Jira board on 27 Dec 2026. Titles are shortened. Days count from the day each item joined the sprint. The notes are written from project records, not from a stand-up.",
+ "tickets": [
+  {
+   "key": "SCRUM-21",
+   "title": "YouTube Shorts series",
+   "status": "To Do",
+   "points": 1,
+   "role": "Owner",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SCRUM-22",
+   "title": "RoboDad Sleep: produce video 2",
+   "status": "To Do",
+   "points": 2,
+   "role": "Owner",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SCRUM-23",
+   "title": "TikTok and social: weekly carousels",
+   "status": "To Do",
+   "points": 1,
+   "role": "Owner",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SCRUM-24",
+   "title": "Influencer Dad: finalise the character and add it to the app",
+   "status": "To Do",
+   "points": 3,
+   "role": "Owner",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 5,
+   "role": "Project records",
+   "text": "SCRUM-21: four Shorts were published from 24 to 27 December. On 26 December the first three had almost no views and none from the Shorts feed. What to do about it is not decided yet."
+  },
+  {
+   "id": "N2",
+   "day": 5,
+   "role": "Project records",
+   "text": "SCRUM-22: all sleep videos were paused on 24 December, the day after this item joined the sprint. It is still in the sprint."
+  },
+  {
+   "id": "N3",
+   "day": 5,
+   "role": "Project records",
+   "text": "SCRUM-23: nothing was posted on TikTok from 19 to 26 December. Three posts are now queued in Buffer for 29 December to 2 January."
+  },
+  {
+   "id": "N4",
+   "day": 5,
+   "role": "Project records",
+   "text": "SCRUM-24: Influencer Dad has a written design but no final look, and he is not in the app. On 24 December the Shorts moved to a separate brand with a different dad."
+  }
+ ]
+}

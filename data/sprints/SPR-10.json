@@ -1,0 +1,85 @@
+{
+ "id": "SPR-10",
+ "title": "Quiet confusion",
+ "goal": "Members can name a beneficiary online",
+ "day": 6,
+ "length": 10,
+ "team_size": 6,
+ "wip_limit": 6,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "BEN-1",
+   "title": "Beneficiary form",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "BEN-2",
+   "title": "Rules for minors",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-2",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "BEN-3",
+   "title": "Confirmation letter",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-3",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "BEN-4",
+   "title": "Test cases",
+   "status": "In Progress",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 4,
+   "role": "Dev-2",
+   "text": "Started BEN-2, a few questions on the rules."
+  },
+  {
+   "id": "N2",
+   "day": 5,
+   "role": "Dev-2",
+   "text": "Went back and forth on BEN-2. Legal and the product side want different things."
+  },
+  {
+   "id": "N3",
+   "day": 6,
+   "role": "Dev-2",
+   "text": "Rewrote BEN-2 again. Not sure which version we're keeping."
+  },
+  {
+   "id": "N4",
+   "day": 6,
+   "role": "Dev-3",
+   "text": "Letter wording for BEN-3 is with legal, no date from them yet."
+  }
+ ]
+}

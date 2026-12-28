@@ -1,0 +1,90 @@
+{
+ "id": "SPR-02",
+ "title": "Healthy sprint",
+ "goal": "Members can download their annual statement as a PDF",
+ "day": 5,
+ "length": 10,
+ "team_size": 5,
+ "wip_limit": 5,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "STM-1",
+   "title": "PDF layout",
+   "status": "Done",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "STM-2",
+   "title": "Statement data query",
+   "status": "Done",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "STM-3",
+   "title": "Download button",
+   "status": "In Review",
+   "points": 2,
+   "role": "Dev-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "STM-4",
+   "title": "Accessibility tags in PDF",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "STM-5",
+   "title": "Regression checks",
+   "status": "To Do",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 5,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 4,
+   "role": "Dev-1",
+   "text": "STM-3 is up for review, nothing in my way."
+  },
+  {
+   "id": "N2",
+   "day": 5,
+   "role": "Dev-2",
+   "text": "STM-4 on track, no blockers."
+  },
+  {
+   "id": "N3",
+   "day": 5,
+   "role": "QA-1",
+   "text": "Ready for STM-5 as soon as we agree the test list this afternoon."
+  }
+ ]
+}

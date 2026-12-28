@@ -1,0 +1,79 @@
+{
+ "id": "SPR-09",
+ "title": "Words that sound scary",
+ "goal": "Agents can block a lost card from the app",
+ "day": 4,
+ "length": 10,
+ "team_size": 5,
+ "wip_limit": 5,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "CRD-1",
+   "title": "Block card button",
+   "status": "In Review",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CRD-2",
+   "title": "Blocked card status API",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-2",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CRD-3",
+   "title": "Unblock flow",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-3",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CRD-4",
+   "title": "Tests for blocked cards",
+   "status": "To Do",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 4,
+   "role": "Dev-1",
+   "text": "CRD-1 shows the blocked state correctly now."
+  },
+  {
+   "id": "N2",
+   "day": 4,
+   "role": "Dev-2",
+   "text": "CRD-2 returns blocked, active and expired. Finishing tomorrow."
+  },
+  {
+   "id": "N3",
+   "day": 4,
+   "role": "Dev-3",
+   "text": "Not stuck, just slow going on CRD-3. Should be fine."
+  }
+ ]
+}

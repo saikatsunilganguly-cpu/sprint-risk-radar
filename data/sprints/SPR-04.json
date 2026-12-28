@@ -1,0 +1,96 @@
+{
+ "id": "SPR-04",
+ "title": "The polite blocker",
+ "goal": "Customers get a delivery date at checkout",
+ "day": 5,
+ "length": 10,
+ "team_size": 6,
+ "wip_limit": 6,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "CHK-1",
+   "title": "Delivery date service",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CHK-2",
+   "title": "Show date in cart",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CHK-3",
+   "title": "Carrier cut-off rules",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-3",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CHK-4",
+   "title": "Checkout copy",
+   "status": "Done",
+   "points": 1,
+   "role": "PO",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "CHK-5",
+   "title": "End to end test",
+   "status": "To Do",
+   "points": 3,
+   "role": "QA-1",
+   "days_in_status": 5,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 3,
+   "role": "Dev-1",
+   "text": "Emailed the carrier for the CHK-1 sandbox keys."
+  },
+  {
+   "id": "N2",
+   "day": 4,
+   "role": "Dev-1",
+   "text": "Chased the carrier again about the keys for CHK-1. Doing some tidying up in the meantime."
+  },
+  {
+   "id": "N3",
+   "day": 5,
+   "role": "Dev-1",
+   "text": "Still nothing back from the carrier on CHK-1. I'll keep tidying."
+  },
+  {
+   "id": "N4",
+   "day": 5,
+   "role": "Dev-3",
+   "text": "CHK-3 fine, about half done."
+  }
+ ]
+}

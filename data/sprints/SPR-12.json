@@ -1,0 +1,90 @@
+{
+ "id": "SPR-12",
+ "title": "Late in the sprint",
+ "goal": "Managers can approve time off on their phone",
+ "day": 8,
+ "length": 10,
+ "team_size": 5,
+ "wip_limit": 5,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "TIM-1",
+   "title": "Approve button",
+   "status": "In Review",
+   "points": 2,
+   "role": "Dev-1",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "TIM-2",
+   "title": "Push notification",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 5,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "TIM-3",
+   "title": "Offline mode",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-3",
+   "days_in_status": 3,
+   "blocked": true,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "TIM-4",
+   "title": "Calendar view",
+   "status": "Done",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 0,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "TIM-5",
+   "title": "Release checklist",
+   "status": "To Do",
+   "points": 1,
+   "role": "PO",
+   "days_in_status": 8,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 7,
+   "role": "Dev-1",
+   "text": "TIM-1 has been sitting there, whoever has a minute please look."
+  },
+  {
+   "id": "N2",
+   "day": 8,
+   "role": "Dev-2",
+   "text": "TIM-2 works on my phone, the app store certificate expired though and I don't know who renews it."
+  },
+  {
+   "id": "N3",
+   "day": 8,
+   "role": "Dev-3",
+   "text": "TIM-3 blocked by the sync library bug, fix is due out Thursday."
+  }
+ ]
+}

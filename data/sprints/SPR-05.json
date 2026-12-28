@@ -1,0 +1,84 @@
+{
+ "id": "SPR-05",
+ "title": "Everything runs through one person",
+ "goal": "Advisers can see a client's full contribution history",
+ "day": 4,
+ "length": 10,
+ "team_size": 5,
+ "wip_limit": 5,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "ADV-1",
+   "title": "History query",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "ADV-2",
+   "title": "Export to spreadsheet",
+   "status": "To Do",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "ADV-3",
+   "title": "Permissions check",
+   "status": "To Do",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 4,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "ADV-4",
+   "title": "History screen",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "ADV-5",
+   "title": "Test plan",
+   "status": "In Progress",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 4,
+   "role": "Dev-2",
+   "text": "I've gone as far as I can on ADV-4 with fake data, the rest needs ADV-1 finished."
+  },
+  {
+   "id": "N2",
+   "day": 4,
+   "role": "Dev-1",
+   "text": "ADV-1 going well."
+  }
+ ]
+}

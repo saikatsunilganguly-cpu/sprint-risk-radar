@@ -1,0 +1,84 @@
+{
+ "id": "SPR-06",
+ "title": "Busy on the wrong things",
+ "goal": "Shoppers can save a basket for later",
+ "day": 5,
+ "length": 10,
+ "team_size": 6,
+ "wip_limit": 6,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "BSK-1",
+   "title": "Save basket API",
+   "status": "In Progress",
+   "points": 5,
+   "role": "Dev-1",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "BSK-2",
+   "title": "Saved basket page",
+   "status": "To Do",
+   "points": 5,
+   "role": "Dev-2",
+   "days_in_status": 5,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "OPS-9",
+   "title": "Upgrade build runner",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "OPS-11",
+   "title": "Tidy old feature flags",
+   "status": "In Progress",
+   "points": 2,
+   "role": "Dev-3",
+   "days_in_status": 2,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "OPS-12",
+   "title": "Report styling request",
+   "status": "In Progress",
+   "points": 2,
+   "role": "Dev-4",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": true
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 5,
+   "role": "Dev-2",
+   "text": "OPS-9 nearly there, then I'll look at the basket page."
+  },
+  {
+   "id": "N2",
+   "day": 5,
+   "role": "Dev-4",
+   "text": "Doing OPS-12, sales asked for it directly."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "SPR-11",
+ "title": "Too much at once",
+ "goal": "Customers can track a repair",
+ "day": 3,
+ "length": 10,
+ "team_size": 4,
+ "wip_limit": 4,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "tickets": [
+  {
+   "key": "RPR-1",
+   "title": "Repair status API",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "RPR-2",
+   "title": "Status page",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-2",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "RPR-3",
+   "title": "Email updates",
+   "status": "In Progress",
+   "points": 2,
+   "role": "Dev-3",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "RPR-4",
+   "title": "Admin screen",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Dev-1",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "RPR-5",
+   "title": "Text updates",
+   "status": "In Progress",
+   "points": 2,
+   "role": "Dev-2",
+   "days_in_status": 1,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "RPR-6",
+   "title": "Test plan",
+   "status": "To Do",
+   "points": 2,
+   "role": "QA-1",
+   "days_in_status": 3,
+   "blocked": false,
+   "linked_to_goal": true,
+   "added_mid_sprint": false
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 3,
+   "role": "Dev-1",
+   "text": "Jumping between RPR-1 and RPR-4 today."
+  },
+  {
+   "id": "N2",
+   "day": 3,
+   "role": "Dev-3",
+   "text": "RPR-3 good."
+  }
+ ]
+}

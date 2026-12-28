@@ -1,0 +1,8 @@
+[
+{"id":"H1","risk":"Reviews piled up because one senior reviewer covered several teams","what_helped":"Paired reviews and a second reviewer per area"},
+{"id":"H2","risk":"Vendor did not answer for days about API access or keys","what_helped":"Named one person to chase, agreed an escalation date on day one"},
+{"id":"H3","risk":"Story was rewritten because legal and product disagreed on the rules","what_helped":"One 30 minute decision meeting with a named decision owner"},
+{"id":"H4","risk":"Security review booked too late and the release slipped","what_helped":"Booked the review slot during refinement, before the sprint"},
+{"id":"H5","risk":"Work needed another team to switch something on first","what_helped":"Agreed the date with the other team and built against a stub"},
+{"id":"H6","risk":"Certificate or access expired and nobody knew who owned it","what_helped":"Added an owner and expiry date to the release checklist"}
+]
