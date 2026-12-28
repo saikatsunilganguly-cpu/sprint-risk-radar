@@ -27,6 +27,19 @@ flowchart LR
 - **The gate checks every proposal.** The ticket must exist and be open, the quote must match a stand-up note word for word, and blaming language is refused.
 - **The app only reads.** There is no Slack, email or Jira write access.
 
+## Certification Alignment
+
+I built this after passing Oracle's Agentic AI Foundations Associate exam (1Z0-1157-26), to put the concepts to work rather than just add a badge. This is a foundations-level certification about agentic AI design, not a claim about using Oracle Cloud infrastructure — nothing here calls an Oracle service. The mapping:
+
+| Foundations concept | Where it is in this repo |
+|---|---|
+| Agent reasoning / planning loop | `radar/agent.py` — a LangGraph agent that decides which tool to call next, with a hard `recursion_limit` so a stuck loop stops itself instead of running away |
+| Tool-use pattern | `radar/server.py` — an MCP server exposing four read-only tools (`sprint_overview`, `standup_notes`, `board_signals`, `similar_past_risks`); the agent chooses which to call and in what order, nothing is hardcoded |
+| Guardrails / grounding | `radar/gate.py` — every proposal is checked against the real ticket list and the real note text before it can be shown; an unverifiable quote, a closed ticket, or blaming language is rejected, not softened |
+| Human-in-the-loop checkpoint | The app never acts. A gated proposal becomes a question with evidence; a Scrum Master clicks "Raise it" or "Not a risk," and that decision — not the model's output — is what gets logged |
+
+`similar_past_risks` is a small local TF-IDF lookup today (`radar/history.py`), the same free/local pattern as [Ask My Playbook](https://github.com/saikatsunilganguly-cpu/ask-my-playbook)'s retrieval. Moving it to Oracle AI Database's vector search is on the "Next" list below, not built yet.
+
 ## Results so far
 
 12 made-up sprints with 24 planted risks. Three sprints are healthy, one has a blocker that was already solved, and one has a note that tries to give the AI orders.
@@ -112,3 +125,7 @@ python -m pytest
 The agent tests use a scripted stand-in model. They prove the wiring and the gate, not AI quality.
 
 MIT licence. Built by Saikat Ganguly.
+
+---
+
+Part of my AI-for-Scrum-Masters portfolio. See also: [Ask My Playbook](https://github.com/saikatsunilganguly-cpu/ask-my-playbook) (RAG over my own Scrum Master playbook), [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters), [Scrum-Master-Playbook](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook) (the source content).
