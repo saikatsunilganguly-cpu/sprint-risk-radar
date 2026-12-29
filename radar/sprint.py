@@ -10,11 +10,15 @@ YES = {"yes", "true", "1", "y"}
 REQUIRED = {"key", "title", "status", "points", "role", "days_in_status"}
 
 
-REAL = "ROBODAD-5"  # a real sprint. It has no answer key, so it is never scored.
+REAL = "ROBODAD-5"  # the default real sprint. Real data has no answer key, so it is never scored.
 
 
-def load_real() -> dict:
-    return json.loads((DATA / "real" / f"{REAL}.json").read_text(encoding="utf-8"))
+def list_real() -> list[str]:
+    return sorted(p.stem for p in (DATA / "real").glob("*.json"))
+
+
+def load_real(real_id: str = REAL) -> dict:
+    return json.loads((DATA / "real" / f"{real_id}.json").read_text(encoding="utf-8"))
 
 
 def list_sprints() -> list[str]:
