@@ -11,13 +11,85 @@ from radar import history
 from radar.run import SHOW, scan
 from radar.sprint import from_upload, list_sprints, load_real, load_sprint, privacy_problems
 
+
+def clip_class(signal: str) -> str:
+    """Which flight-strip clip color a signal gets. Color carries meaning: it is set once
+    here from the signal name, never picked for looks."""
+    s = signal.lower()
+    if "block" in s:
+        return "clip-blocked"
+    if "queue" in s or "ageing" in s or "wip" in s:
+        return "clip-queue"
+    if "not_started" in s or "nothing_started" in s:
+        return "clip-idle"
+    if "scope" in s or "drift" in s or "depend" in s:
+        return "clip-scope"
+    return "clip-dflt"
+
 st.set_page_config(page_title="Sprint Risk Radar", page_icon="📡", layout="centered")
 st.markdown("""<style>
-.stApp{background-image:radial-gradient(#1d2b5318 1px,transparent 1.2px);background-size:9px 9px}
-h1{font-weight:900!important;text-transform:uppercase;letter-spacing:-1px;text-shadow:3px 2px 0 #f2866b}
-.tag{display:inline-block;background:#1D2B53;color:#F4EDDC;padding:2px 9px;font-weight:700}
-.quote{border-left:4px solid #C8321F;padding:4px 12px;margin:8px 0;background:#fffaf0;overflow-wrap:anywhere}
-.ask{font-size:1.12rem;font-weight:700}
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+:root{
+  --board:#1B2225; --rail:#232B2E; --rail-line:#30393D;
+  --paper:#F2F0EB; --paper-dim:#E6E2D8;
+  --ink:#22262A; --fog:#9FADA7; --off:#ECEFEA; --accent:#8FD6CF;
+  --blocked:#B23A2E; --queue:#C98A2E; --idle:#5C6B73; --scope:#7A4FA0; --dflt:#8A8F94;
+}
+.stApp{background:var(--board)!important}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stMarkdownContainer"] p, [data-testid="stMarkdownContainer"] li, .stCaption{
+  font-family:'IBM Plex Sans',sans-serif; color:var(--fog)}
+h1{font-family:'JetBrains Mono',monospace!important;font-weight:700!important;letter-spacing:1px;
+   text-transform:uppercase;color:var(--off)!important;text-shadow:none!important;
+   border-bottom:3px solid var(--accent);padding-bottom:10px;display:inline-block}
+h3{font-family:'JetBrains Mono',monospace!important;color:var(--off)!important;font-weight:700!important}
+[data-testid="stWidgetLabel"] p{color:var(--fog)!important;font-family:'JetBrains Mono',monospace;font-size:0.82rem}
+
+/* Sprint picker: channel tabs, not radio dots */
+div[data-testid="stRadioGroup"]{gap:0}
+label[data-testid="stRadioOption"]{background:var(--rail);border:1px solid var(--rail-line);
+   margin-right:-1px;padding:6px 14px;font-family:'JetBrains Mono',monospace;font-size:0.8rem}
+label[data-testid="stRadioOption"][data-selected="true"]{background:var(--paper);border-color:var(--accent);z-index:1;position:relative}
+label[data-testid="stRadioOption"] p{color:var(--fog)}
+label[data-testid="stRadioOption"][data-selected="true"] p{color:var(--ink)}
+label[data-testid="stRadioOption"] > div:first-child{display:none}
+
+/* Selectbox */
+.react-aria-ComboBox button, .react-aria-ComboBox input{background:var(--rail)!important;
+   border:1px solid var(--rail-line)!important;color:var(--off)!important;border-radius:2px!important;
+   font-family:'JetBrains Mono',monospace!important}
+
+/* Toggle */
+div[data-testid="stCheckbox"] label:has(input:checked) div{background:var(--accent)!important;border-color:var(--accent)!important}
+
+/* Buttons: rubber-stamp */
+.stButton button{border-radius:2px!important;font-family:'JetBrains Mono',monospace;letter-spacing:0.5px;
+   text-transform:uppercase;font-size:0.78rem}
+[data-testid="stBaseButton-primary"]{background:var(--off)!important;color:var(--board)!important;border:none!important}
+[data-testid="stBaseButton-primary"]:hover{background:var(--accent)!important}
+[data-testid="stBaseButton-secondary"]{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--ink)!important}
+[data-testid="stBaseButton-secondary"]:hover{background:var(--paper-dim)!important;border-color:var(--accent)!important}
+
+/* Risk strip (flight-strip card) */
+.clip{display:none}
+div[data-testid="stLayoutWrapper"]:has(.clip){background:var(--paper)!important;
+   border:1px solid #cfc9b8!important;border-left-width:6px!important;border-radius:2px!important;box-shadow:none!important}
+div[data-testid="stLayoutWrapper"]:has(.clip-blocked){border-left-color:var(--blocked)!important}
+div[data-testid="stLayoutWrapper"]:has(.clip-queue){border-left-color:var(--queue)!important}
+div[data-testid="stLayoutWrapper"]:has(.clip-idle){border-left-color:var(--idle)!important}
+div[data-testid="stLayoutWrapper"]:has(.clip-scope){border-left-color:var(--scope)!important}
+div[data-testid="stLayoutWrapper"]:has(.clip-dflt){border-left-color:var(--dflt)!important}
+div[data-testid="stLayoutWrapper"]:has(.clip) [data-testid="stMarkdownContainer"] p,
+div[data-testid="stLayoutWrapper"]:has(.clip) [data-testid="stMarkdownContainer"] b,
+div[data-testid="stLayoutWrapper"]:has(.clip) [data-testid="stMarkdownContainer"] small,
+div[data-testid="stLayoutWrapper"]:has(.clip) .quote,
+div[data-testid="stLayoutWrapper"]:has(.clip) .quote b,
+div[data-testid="stLayoutWrapper"]:has(.clip) [data-testid="stCaptionContainer"] p{color:var(--ink)!important}
+.tag{display:inline-block;background:var(--ink);color:var(--paper);padding:2px 9px;font-weight:700;
+   font-family:'JetBrains Mono',monospace;font-size:0.72rem;letter-spacing:0.5px}
+.quote{border-left:3px solid var(--ink);padding:3px 10px;margin:6px 0;background:var(--paper-dim);
+   overflow-wrap:anywhere;font-size:0.9rem}
+.ask{font-size:1.05rem;font-weight:700}
 </style>""", unsafe_allow_html=True)
 esc = html.escape
 state = st.session_state
@@ -90,6 +162,7 @@ if "result" in state and state.scanned == current:
             found_by = {"agent": "AI agent, from the notes", "keywords": "keyword check, from the notes"}.get(r["origin"], "rule, from the board")
             quotes = "".join(f"<div class='quote'><b>{esc(e['source'])}</b> {esc(e['quote'])}</div>" for e in r["evidence"][:3])
             more = f"<small>and {len(r['evidence']) - 3} more</small>" if len(r["evidence"]) > 3 else ""
+            st.markdown(f"<i class='clip {clip_class(r['signal'])}'></i>", unsafe_allow_html=True)
             st.markdown(f"<span class='tag'>{esc(r['signal'].replace('_', ' '))}</span> "
                         f"<b>{esc(', '.join(r['items']))}</b><p>{esc(r['why'])}</p>{quotes}{more}"
                         f"<p class='ask'>Ask: {esc(r['question'])}</p><small>Found by: {found_by}</small>",
