@@ -9,7 +9,7 @@ import streamlit as st
 
 from radar import history
 from radar.run import SHOW, scan
-from radar.sprint import from_upload, list_sprints, load_real, load_sprint, privacy_problems
+from radar.sprint import from_upload, list_real, list_sprints, load_real, load_sprint, privacy_problems
 
 
 def clip_class(signal: str) -> str:
@@ -104,7 +104,8 @@ if source == "Sample sprint":
     names = {i: f"{load_sprint(i)['title']}" for i in list_sprints()}
     sprint = load_sprint(st.selectbox("Choose a made-up sprint", list(names), format_func=names.get))
 elif source.startswith("Real"):
-    sprint = load_real()
+    real_names = {i: load_real(i)["title"] for i in list_real()}
+    sprint = load_real(st.selectbox("Choose a real snapshot", list(real_names), format_func=real_names.get))
     st.caption(sprint["about"])
 else:
     st.info("Use role labels such as Dev-1, not names. Leave out client details.")

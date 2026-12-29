@@ -1,0 +1,104 @@
+{
+ "id": "ROBODAD-OTTO",
+ "title": "Otto & the Novel: Roadblocks (Dec 2026)",
+ "goal": "Give each motion game its own job and lock one brand look everywhere.",
+ "day": 13,
+ "length": 13,
+ "team_size": 1,
+ "wip_limit": 2,
+ "median_days_by_status": {
+  "In Progress": 3,
+  "In Review": 2
+ },
+ "about": "Real data: the Otto/novel side of the RoboDad Jira board, reconstructed from project records across Sprint 4 and the few days around it (7\u201324 Dec 2026). None of this work was tied to Sprint 4's actual goal (motion-game polish and brand), which is itself part of the story. The notes are written from project records, not from a stand-up.",
+ "tickets": [
+  {
+   "key": "SCRUM-18",
+   "title": "Finalize manuscript v1g and upload to KDP",
+   "status": "In Progress",
+   "points": 3,
+   "role": "Owner",
+   "days_in_status": 5,
+   "blocked": true,
+   "linked_to_goal": false,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SCRUM-93",
+   "title": "Publish Same Both Ways as a Kobo pre-order",
+   "status": "In Progress",
+   "points": 2,
+   "role": "Owner",
+   "days_in_status": 1,
+   "blocked": true,
+   "linked_to_goal": false,
+   "added_mid_sprint": false
+  },
+  {
+   "key": "SCRUM-124",
+   "title": "Same Both Ways story game: art-style direction",
+   "points": 5,
+   "role": "Owner",
+   "status": "In Progress",
+   "days_in_status": 13,
+   "blocked": true,
+   "linked_to_goal": false,
+   "added_mid_sprint": true
+  },
+  {
+   "key": "SCRUM-125",
+   "title": "\"One to talk over\" parent-teen two-phone test",
+   "status": "In Progress",
+   "points": 2,
+   "role": "Owner",
+   "days_in_status": 9,
+   "blocked": false,
+   "linked_to_goal": false,
+   "added_mid_sprint": true
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "day": 7,
+   "role": "Project records",
+   "text": "SCRUM-18: Amazon KDP's identity verification is stuck; support says they can't verify it by hand. Dropping Amazon for the book and going wide without it, still aiming for 28 Dec."
+  },
+  {
+   "id": "N2",
+   "day": 8,
+   "role": "Project records",
+   "text": "SCRUM-93: Kobo rejected the Same Both Ways pre-order the day after it was submitted. No second store was tried; the novel itself was parked the same day and scrapped outright on 13 Dec."
+  },
+  {
+   "id": "N3",
+   "day": 11,
+   "role": "Project records",
+   "text": "SCRUM-124: the scrapped novel is being rebuilt as a story game cartridge inside O.T.T.O, starting from an 11 Dec room-1 prototype."
+  },
+  {
+   "id": "N4",
+   "day": 14,
+   "role": "Project records",
+   "text": "SCRUM-124: three art styles were compared and one was picked, then on the same day the whole project was called not promising and put up for a pivot or salvage."
+  },
+  {
+   "id": "N5",
+   "day": 15,
+   "role": "Project records",
+   "text": "SCRUM-125: a small test was approved, a two-player two-phone Otto puzzle for a parent and teen, kept separate from the live app and explicitly not yet a final direction."
+  },
+  {
+   "id": "N6",
+   "day": 20,
+   "role": "Project records",
+   "text": "SCRUM-124: no further work since 14 Dec; still waiting on a decision on whether this is salvageable."
+  },
+  {
+   "id": "N7",
+   "day": 24,
+   "role": "Project records",
+   "text": "All of Otto, including SCRUM-124 and the SCRUM-125 parent-teen test, was paused. The parent-teen niche never became the direction; it was dropped along with the rest."
+  }
+ ]
+}
