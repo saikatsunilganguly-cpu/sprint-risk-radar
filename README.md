@@ -2,7 +2,9 @@
 
 Finds sprint work that may be stuck, shows the evidence, and suggests a question to ask. A person decides what happens next.
 
-![Sprint Risk Radar showing a blocked ticket and a review queue](docs/screenshot.png)
+![Sprint Risk Radar showing a blocked ticket and a review queue, styled as a flight-strip board](docs/screenshot.png)
+
+The look is built around a real analog: air-traffic flight strips. Controllers track risk on color-clipped paper strips, hand-annotated, moved as things change — but a controller always makes the final call. That is the same shape as this tool: evidence on a strip, a colored clip for what kind of risk it is, a human who decides.
 
 ## The problem
 
